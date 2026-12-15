@@ -63,10 +63,12 @@ class ColorsimilarityData {
   num? hslSimilarity;
   num? overallSimilarity;
   num? deltaE;
+  num? deltaE_2000;
   num? hueDifference;
   num? saturationDifference;
   num? lightnessDifference;
   String? similarityCategory;
+  String? perceptualCategory;
   bool? areIdentical;
 
   ColorsimilarityData({
@@ -77,10 +79,12 @@ class ColorsimilarityData {
     this.hslSimilarity,
     this.overallSimilarity,
     this.deltaE,
+    this.deltaE_2000,
     this.hueDifference,
     this.saturationDifference,
     this.lightnessDifference,
     this.similarityCategory,
+    this.perceptualCategory,
     this.areIdentical,
   });
 
@@ -92,10 +96,12 @@ class ColorsimilarityData {
       hslSimilarity: json['hsl_similarity'],
       overallSimilarity: json['overall_similarity'],
       deltaE: json['delta_e'],
+      deltaE_2000: json['delta_e_2000'],
       hueDifference: json['hue_difference'],
       saturationDifference: json['saturation_difference'],
       lightnessDifference: json['lightness_difference'],
       similarityCategory: json['similarity_category'],
+      perceptualCategory: json['perceptual_category'],
       areIdentical: json['are_identical'],
     );
 }

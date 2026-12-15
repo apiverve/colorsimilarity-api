@@ -32,10 +32,12 @@ declare module '@apiverve/colorsimilarity' {
       hslSimilarity:        number | null;
       overallSimilarity:    number | null;
       deltaE:               number | null;
+      deltaE2000:           number | null;
       hueDifference:        number | null;
       saturationDifference: number | null;
       lightnessDifference:  number | null;
       similarityCategory:   null | string;
+      perceptualCategory:   null | string;
       areIdentical:         boolean | null;
   }
   

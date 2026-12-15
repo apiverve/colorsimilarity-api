@@ -106,11 +106,13 @@ client = APIVerve::Colorsimilarity::Client.new(
     "rgb_similarity": 93.6,
     "hsl_similarity": 97.71,
     "overall_similarity": 95.65,
-    "delta_e": 28.28,
+    "delta_e": 10.61,
+    "delta_e_2000": 3.65,
     "hue_difference": 1.15,
     "saturation_difference": 0,
     "lightness_difference": 3.92,
     "similarity_category": "nearly identical",
+    "perceptual_category": "perceptible at a glance",
     "are_identical": false
   }
 }

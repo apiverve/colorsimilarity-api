@@ -53,6 +53,9 @@ namespace APIVerve.API.ColorSimilarityCalculator
         [JsonProperty("delta_e")]
         public double? DeltaE { get; set; }
 
+        [JsonProperty("delta_e_2000")]
+        public double? DeltaE2000 { get; set; }
+
         [JsonProperty("hue_difference")]
         public double? HueDifference { get; set; }
 
@@ -64,6 +67,9 @@ namespace APIVerve.API.ColorSimilarityCalculator
 
         [JsonProperty("similarity_category")]
         public string SimilarityCategory { get; set; }
+
+        [JsonProperty("perceptual_category")]
+        public string PerceptualCategory { get; set; }
 
         [JsonProperty("are_identical")]
         public bool? AreIdentical { get; set; }
